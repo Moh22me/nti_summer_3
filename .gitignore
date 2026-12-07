@@ -1,3 +1,18 @@
+# Environments
 .venv/
+venv/
+env/
 
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
 
+# Jupyter
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
